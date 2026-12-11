@@ -1,27 +1,4 @@
-plugins {
-    id 'com.android.application'
-}
-
-android {
-    namespace 'com.nexttv.hub'
-    compileSdk 35
-
-    defaultConfig {
-        applicationId 'com.nexttv.hub'
-        minSdk 23
-        targetSdk 28
-        versionCode 1
-        versionName '0.1.0'
-
-        // Справка Сбера указывает armeabi-v7a для ряда устройств Салют ТВ.
-        // Оставляем только эту ABI в первом тестовом APK; точную модель нужно проверить.
-        ndk {
-            abiFilters 'armeabi-v7a'
-        }
-    }
-
-    compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
-    }
+plugins { id 'com.android.application' }
+android { namespace 'com.graytv.launcher'; compileSdk 35
+ defaultConfig { applicationId 'com.graytv.launcher'; minSdk 23; targetSdk 32; versionCode 1; versionName '1.0' }
 }
