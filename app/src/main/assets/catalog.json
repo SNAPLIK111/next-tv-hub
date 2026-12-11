@@ -1,0 +1,17 @@
+{
+  "appName": "Next TV Hub",
+  "language": "ru",
+  "featured": {
+    "title": "Ваш телевизор. Ваш контент.",
+    "subtitle": "Добавьте свои видео и сервисы в каталог Next TV Hub."
+  },
+  "sections": [
+    {"id": "continue", "title": "Продолжить просмотр", "items": []},
+    {"id": "movies", "title": "Фильмы и сериалы", "items": []},
+    {"id": "channels", "title": "Видео и каналы", "items": []}
+  ],
+  "advertising": {
+    "enabled": false,
+    "items": []
+  }
+}
